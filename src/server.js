@@ -58,7 +58,7 @@ import member_router from "./routes/member.router.js";
 const app = express()
 
 const allowedOrigins = [
-    'https://frontend-wine-iota-90.vercel.app',
+    'https://frontend-final-chi.vercel.app',
     'http://localhost:5173'
 ];
 
